@@ -1,7 +1,7 @@
 {
-  "name": "hxj-ticket-bot",
+  "name": "5m look up-ticket-bot",
   "version": "1.0.0",
-  "description": "HXJ Leaks Discord Ticket & Verify Bot",
+  "description": "Fivem Look up",
   "main": "bot.js",
   "scripts": {
     "start": "node bot.js"
@@ -12,7 +12,7 @@
     "verify-bot",
     "hxj"
   ],
-  "author": "HXJ",
+  "author": "5m",
   "license": "MIT",
   "dependencies": {
     "discord.js": "^14.15.3",
