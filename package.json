@@ -1,0 +1,21 @@
+{
+  "name": "hxj-ticket-bot",
+  "version": "1.0.0",
+  "description": "HXJ Leaks Discord Ticket & Verify Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "keywords": [
+    "discord",
+    "ticket-bot",
+    "verify-bot",
+    "hxj"
+  ],
+  "author": "HXJ",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5"
+  }
+}
